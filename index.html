@@ -399,16 +399,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #148af5;outline-offset:4p
  .hero .actions .btn{min-width:0;width:100%;padding-inline:8px}
  .hero .actions .primary{grid-column:1/-1}
  .section-head h2{font-size:clamp(27px,7.8vw,36px)}
-}/* 21st Hero 5805 (beratberkayg), motion 4051 (reuno-ui) */
-main .hero{isolation:isolate;overflow:hidden;background:linear-gradient(#03070d,#091421 55%,#244461 80%,#e0f6ff 99%)!important;padding-bottom:clamp(94px,11vw,155px)}
-main .hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#ffffff18 1px,transparent 1px),linear-gradient(#ffffff18 1px,transparent 1px)!important;background-size:6rem 5rem!important;mask-image:radial-gradient(ellipse 80% 60% at 50% 0%,black 70%,transparent 110%);pointer-events:none}
-.hero-horizon{position:absolute;left:50%;top:calc(100% - clamp(75px,9vw,135px));width:max(140%,700px);height:clamp(460px,55vw,750px);translate:-50% 0;border-radius:100%;background:radial-gradient(closest-side,#06101a 82%,#eafaff);pointer-events:none}
-main .hero-grid{justify-content:center;min-height:auto;padding-top:36px}
-main .hero-grid>div:first-child{width:100%!important;max-width:950px!important;text-align:center}
-main .hero h1,main .hero p,main .hero-points{margin-inline:auto}
-main .hero h1{max-width:940px}
-main .hero .actions,main .hero-point b{justify-content:center}
-main .hero h1 i{display:inline-block;font-style:normal}
+}main .hero h1 i{display:inline-block;font-style:normal}
 main .hero h1 span i{color:#69deff}
 @media(prefers-reduced-motion:no-preference){
  main .hero h1 i{animation:word-appear .8s ease-out backwards;animation-delay:calc(var(--n)*65ms)}
@@ -439,7 +430,40 @@ main .hero h1 span i{color:#69deff}
 .hero-glow.active{opacity:1}
 .hero-pulse{position:absolute;width:90px;height:90px;translate:-50% -50%;border:1px solid #78eaff;border-radius:50%;pointer-events:none;animation:pulse-glow 1s ease-out forwards}
 @keyframes pulse-glow{0%,100%{opacity:.1;transform:scale(1)}50%{opacity:.3;transform:scale(1.1)}}
-</style></head>
+main .hero{min-height:0!important;padding:100px 0 46px!important}
+main .hero-grid{min-height:clamp(440px,65svh,740px)!important}
+main .hero:before{background:linear-gradient(90deg,#02101bf5,#04111d99 48%,transparent 90%)!important}
+main .hero h1{font-size:clamp(36px,4.7vw,68px)}
+main .hero .actions{display:flex;flex-wrap:wrap}
+main .hero .actions .btn{width:auto;padding-inline:16px}
+.services{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.services .service{align-items:center;padding:22px 10px;text-align:center;min-height:0}
+.ficon{width:53px;height:53px;fill:none;stroke:#0875cc;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round;background:#e8f6ff;padding:8px;border-radius:16px}
+.service h3{margin:12px 0 6px;font-size:20px}
+.qty:not([hidden]),.estimate:not([hidden]){display:flex;align-items:center;justify-content:space-between}
+.qty{background:#edf6fd;border-radius:15px;margin-top:16px;width:min(100%,165px);font-weight:800}
+.qty button{cursor:pointer;background:#0669c4;color:white;border:0;border-radius:14px;width:44px;height:44px;font-size:24px}
+.qty button:disabled{background:transparent;color:#688197;cursor:default}
+.estimate,.more-clean{grid-column:1/-1}
+.estimate{background:#081d31;color:white;border-radius:20px;padding:16px 22px;gap:14px;flex-wrap:wrap}
+.more-clean{color:#065ca8;font-weight:650;text-align:center}
+@media(max-width:900px){
+ .services{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ main .hero:before{background:linear-gradient(90deg,#03111ee8,#03111e69)!important}
+ main .hero h1{font-size:clamp(28px,8.5vw,52px)}
+ main .hero .actions{display:grid;grid-template-columns:1fr 1fr}
+ main .hero .actions .primary{grid-column:1/-1}
+ main .hero .actions .btn{padding-inline:6px}
+ .services .service h3{font-size:17px}
+ .estimate{justify-content:center!important;text-align:center}
+}
+@media(prefers-reduced-motion:no-preference){
+ .arrive{animation:appear .55s ease-out backwards}
+ @keyframes appear{from{opacity:0;translate:0 15px}}
+ details[open] p{animation:appear .3s ease-out}
+ .ficon{transition:transform .28s}
+ .service:hover .ficon{transform:translateY(-4px) rotate(-5deg)}
+}</style></head>
 <body>
 
 <header class="top"><div class="wrap nav">
@@ -449,36 +473,43 @@ main .hero h1 span i{color:#69deff}
 </div></header>
 
 <main>
-<section class="hero"><div class="hero-horizon" aria-hidden="true"></div><div class="wrap hero-grid">
+<section class="hero"><img class="hero-bg" src="hero-home.webp?v=20261007" width="1672" height="941" alt="Химчистка мебели на дому в Нефтеюганске" fetchpriority="high"><div class="wrap hero-grid">
 <div>
 <div class="eyebrow">Нефтеюганск · выезд на дом</div>
 <h1>Химчистка мебели в Нефтеюганске <span>с выездом на дом.</span></h1>
-<p>Въевшиеся пятна или запахи после детей и питомцев? Пришлите фото: обсудим ткань и загрязнение, подберём способ чистки и согласуем стоимость до выезда.</p>
-<div class="actions"><a class="btn primary" href="#contact"><svg class="ui-ico ui-icon-message" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 11.5a7.5 7.5 0 0 1-8 7.4 8.6 8.6 0 0 1-4.1-1L4 19l1.2-3.2A7.2 7.2 0 0 1 4.5 12 7.5 7.5 0 0 1 12 4.5a7.5 7.5 0 0 1 8 7Z"/><path d="M8 12h.01M12 12h.01M16 12h.01"/></svg>Узнать стоимость по фото</a><a class="btn outline" href="tel:+79120883029"><svg class="ui-ico ui-icon-phone" aria-hidden="true" viewBox="0 0 24 24"><path d="M6.6 3.8 9 6.5 7.2 9.4c1.4 2.5 2.9 4 5.4 5.4l2.9-1.8 2.7 2.4c.5.4.6 1.2.2 1.8l-1.3 1.7c-.6.8-1.7 1.1-2.7.7C9 17.7 6.3 15 4.5 11.6c-.4-1-.1-2.1.7-2.7l1.7-1.3c.6-.4 1.4-.3 1.8.2Z"/></svg>Позвонить</a><a class="btn outline" href="ceny.html">Цены →</a></div>
-<div class="hero-points"><div class="hero-point"><b><svg class="ui-ico ui-icon-car" aria-hidden="true" viewBox="0 0 24 24"><path d="m5 11 1.5-4h11L19 11M4 11h16v6H4z"/><path d="M7 17v2M17 17v2M7 14h.01M17 14h.01"/></svg>Выезд по Нефтеюганску</b><span>Работаем у вас, без вывоза мебели.</span></div><div class="hero-point"><b><svg class="ui-ico ui-icon-check" aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg>Сначала проверяем материал</b><span>Проверяем реакцию ткани перед чисткой.</span></div><div class="hero-point"><b><svg class="ui-ico ui-icon-message" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 11.5a7.5 7.5 0 0 1-8 7.4 8.6 8.6 0 0 1-4.1-1L4 19l1.2-3.2A7.2 7.2 0 0 1 4.5 12 7.5 7.5 0 0 1 12 4.5a7.5 7.5 0 0 1 8 7Z"/><path d="M8 12h.01M12 12h.01M16 12h.01"/></svg>Связь без лишних шагов</b><span>VK · Авито · MAX · телефон — выбирайте удобное.</span></div></div>
+<p>Пятна или запах от питомцев? Оценим чистку по фото и согласуем цену до выезда.</p>
+<div class="actions"><a class="btn primary" href="#contact"><svg class="ui-ico ui-icon-message" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 11.5a7.5 7.5 0 0 1-8 7.4 8.6 8.6 0 0 1-4.1-1L4 19l1.2-3.2A7.2 7.2 0 0 1 4.5 12 7.5 7.5 0 0 1 12 4.5a7.5 7.5 0 0 1 8 7Z"/><path d="M8 12h.01M12 12h.01M16 12h.01"/></svg>Узнать стоимость по фото</a><a class="btn outline" href="tel:+79120883029"><svg class="ui-ico ui-icon-phone" aria-hidden="true" viewBox="0 0 24 24"><path d="M6.6 3.8 9 6.5 7.2 9.4c1.4 2.5 2.9 4 5.4 5.4l2.9-1.8 2.7 2.4c.5.4.6 1.2.2 1.8l-1.3 1.7c-.6.8-1.7 1.1-2.7.7C9 17.7 6.3 15 4.5 11.6c-.4-1-.1-2.1.7-2.7l1.7-1.3c.6-.4 1.4-.3 1.8.2Z"/></svg>Позвонить</a><a class="btn outline" href="#uslugi">Рассчитать цену</a></div>
+
 </div>
 
 
 </div></section>
 
-<div class="darkband"><div class="wrap"><span>ДИВАНЫ</span><i>✦</i><span>КРЕСЛА</span><i>✦</i><span>СТУЛЬЯ</span><i>✦</i><span>МАТРАСЫ</span><i>✦</i><span>ВЫЕЗД НА ДОМ</span><i>✦</i><span>НЕФТЕЮГАНСК</span></div></div>
 
-<section id="uslugi" class="section"><div class="wrap"><div class="section-head"><div><div class="kicker">Наши услуги</div><h2>Диваны, кресла, стулья и матрасы — с выездом на дом.</h2></div><p>Перед чисткой проверяем материал и подбираем подходящий способ работы.</p></div>
+
+<section id="uslugi" class="section"><div class="wrap"><div class="section-head"><div><div class="kicker">Наши услуги</div><h2>Что почистить?</h2></div><p>Выберите количество предметов.</p></div>
 <div class="services">
-<a class="service" href="chistka-divanov-nefteyugansk.html"><div class="service-icon"><svg class="ui-ico service-ui" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 13V9a3 3 0 0 1 6 0v4M13 13V9a3 3 0 0 1 6 0v4"/><path d="M4 13h16v5H4zM6 18v2M18 18v2"/></svg></div><h3>Диваны</h3><p>Прямые и угловые, пятна и следы эксплуатации.</p><span class="price">от 2 900 ₽</span></a>
-<a class="service" href="chistka-kresel-nefteyugansk.html"><div class="service-icon"><svg class="ui-ico service-ui" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 5h10v8H7zM6 13h12l2 4H4zM8 17v3M16 17v3"/></svg></div><h3>Кресла</h3><p>Освежаем мягкую обивку и аккуратно работаем с загрязнениями.</p><span class="price">от 1 400 ₽</span></a>
-<a class="service" href="chistka-stulev-nefteyugansk.html"><div class="service-icon"><svg class="ui-ico service-ui" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 5h10v8H7zM6 13h12l2 4H4zM8 17v3M16 17v3"/></svg></div><h3>Стулья</h3><p>Мягкие сиденья и обивка — удобно заказать несколько сразу.</p><span class="price">от 400 ₽</span></a>
-<a class="service" href="chistka-matrasov-nefteyugansk.html"><div class="service-icon"><svg class="ui-ico service-ui" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 16V7M4 12h16v4M20 16v3M4 16v3M6 12V9a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v3"/></svg></div><h3>Матрасы</h3><p>Чистим поверхность матраса с выездом на дом.</p><span class="price">от 2 400 ₽</span></a>
-<a class="service" href="chistka-mebeli-nefteyugansk.html"><div class="service-icon"><svg class="ui-ico service-ui" aria-hidden="true" viewBox="0 0 24 24"><path d="M8 4h8M10 4v5l-5 9a2 2 0 0 0 1.8 2.9h10.4A2 2 0 0 0 19 18l-5-9V4"/><path d="M8 15h8"/></svg></div><h3>Мягкая мебель</h3><p>Комплексная чистка мебели на месте.</p><span class="price">уточним по фото</span></a>
-<a class="service" href="#contact"><div class="service-icon"><svg class="ui-ico service-ui" aria-hidden="true" viewBox="0 0 24 24"><path d="M8 4h8M10 4v5l-5 9a2 2 0 0 0 1.8 2.9h10.4A2 2 0 0 0 19 18l-5-9V4"/><path d="M8 15h8"/></svg></div><h3>Пятна и запахи</h3><p>Обсуждаем задачу и подбираем решение под ткань.</p><span class="price">уточним по фото</span></a>
+<article class="service"><svg class="ficon" aria-hidden="true" viewBox="0 0 32 32"><path d="M5 13V8Q5 4 9 4H23Q27 4 27 8V13M7 17H25V14a3 3 0 0 1 6 0V24H1V14a3 3 0 0 1 6 0ZM16 5V16M5 24v3M27 24v3"/></svg>
+<h3><a href="chistka-divanov-nefteyugansk.html">Диваны ↗</a></h3><span class="price">от 2 900 ₽</span>
+<div class="qty" hidden><button type="button" aria-label="Убавить — Диваны" disabled>−</button><output>0</output><button type="button" aria-label="Добавить — Диваны">+</button></div></article>
+<article class="service"><svg class="ficon" aria-hidden="true" viewBox="0 0 32 32"><path d="M7 13V8Q7 3 12 3H20Q25 3 25 8V13M10 19H22V15a3 3 0 0 1 6 0V25H4V15a3 3 0 0 1 6 0ZM8 25v3M24 25v3"/></svg>
+<h3><a href="chistka-kresel-nefteyugansk.html">Кресла ↗</a></h3><span class="price">от 1 400 ₽</span>
+<div class="qty" hidden><button type="button" aria-label="Убавить — Кресла" disabled>−</button><output>0</output><button type="button" aria-label="Добавить — Кресла">+</button></div></article>
+<article class="service"><svg class="ficon" aria-hidden="true" viewBox="0 0 32 32"><path d="M8 16V5Q8 3 10 3H22Q24 3 24 5V16M6 16H26V21H6ZM9 21L7 29M23 21L25 29M12 8H20"/></svg>
+<h3><a href="chistka-stulev-nefteyugansk.html">Стулья ↗</a></h3><span class="price">от 400 ₽</span>
+<div class="qty" hidden><button type="button" aria-label="Убавить — Стулья" disabled>−</button><output>0</output><button type="button" aria-label="Добавить — Стулья">+</button></div></article>
+<article class="service"><svg class="ficon" aria-hidden="true" viewBox="0 0 32 32"><path d="M2 14L19 5L30 11V18L13 28L2 21ZM2 14L13 21L30 11M13 21V28M12 13l1 .5M19 10l1 .5M18 15l1 .5"/></svg>
+<h3><a href="chistka-matrasov-nefteyugansk.html">Матрасы ↗</a></h3><span class="price">от 2 400 ₽</span>
+<div class="qty" hidden><button type="button" aria-label="Убавить — Матрасы" disabled>−</button><output>0</output><button type="button" aria-label="Добавить — Матрасы">+</button></div></article>
+<div class="estimate" hidden><strong aria-live="polite">Добавьте мебель кнопкой +</strong><a class="btn primary" href="#contact">Уточнить по фото</a></div><a class="more-clean" href="chistka-mebeli-nefteyugansk.html">Несколько предметов за один выезд →</a>
+
 </div></div></section>
 
-<section class="section soft"><div class="wrap"><div class="section-head"><div><div class="kicker">Как мы работаем</div><h2>Всё понятно с первого сообщения.</h2></div><p>Фото → оценка → стоимость → время выезда.</p></div>
-<div class="steps"><div class="step"><div class="num">1</div><b>Пишете нам</b><span>VK, Авито, MAX или телефон.</span></div><div class="step"><div class="num">2</div><b>Присылаете фото</b><span>Фото или короткое описание мебели.</span></div><div class="step"><div class="num">3</div><b>Согласовываем время</b><span>Оцениваем объём и называем стоимость.</span></div><div class="step"><div class="num">4</div><b>Приезжаем и чистим</b><span>Приезжаем с оборудованием и чистим у вас.</span></div></div></div></section>
 
 
 
-<section id="works" class="section"><div class="wrap"><div class="section-head"><div><div class="kicker">Наши работы</div><h2>Реальные работы — результат видно сразу.</h2></div><p>Сдвиньте разделитель на карточках — результат видно сразу.</p></div>
+
+<section id="works" class="section"><div class="wrap"><div class="section-head"><div><div class="kicker">Наши работы</div><h2>До и после</h2></div><p>Потяните разделитель.</p></div>
 <div class="gallery">
 <article class="compare"><img width="640" height="800" decoding="async" class="after" src="assets/after-corner.jpg" alt="Угловой диван после химчистки мебели в Нефтеюганске" loading="lazy"><img width="640" height="800" decoding="async" class="before" src="assets/before-corner.jpg" alt="Угловой диван до химчистки мебели в Нефтеюганске" loading="lazy"><div class="divider"></div><div class="handle"><svg class="ui-ico compare-ui" aria-hidden="true" viewBox="0 0 24 24"><path d="m8 5-7 7 7 7M16 5l7 7-7 7M9 12h6"/></svg></div><div class="labels"><span>ДО</span><span>ПОСЛЕ</span></div><input type="range" min="0" max="100" value="52" aria-label="Сравнение углового дивана"></article>
 <article class="compare"><img width="640" height="800" decoding="async" class="after" src="assets/after-sofa.jpg" alt="Диван после химчистки с выездом на дом в Нефтеюганске" loading="lazy"><img width="640" height="800" decoding="async" class="before" src="assets/before-sofa.jpg" alt="Диван до химчистки с выездом на дом в Нефтеюганске" loading="lazy"><div class="divider"></div><div class="handle"><svg class="ui-ico compare-ui" aria-hidden="true" viewBox="0 0 24 24"><path d="m8 5-7 7 7 7M16 5l7 7-7 7M9 12h6"/></svg></div><div class="labels"><span>ДО</span><span>ПОСЛЕ</span></div><input type="range" min="0" max="100" value="52" aria-label="Сравнение дивана"></article>
@@ -496,9 +527,9 @@ main .hero h1 span i{color:#69deff}
       <div class="trust-head">
         <div>
           <div class="kicker trust-kicker">ПОЧЕМУ НАМ ДОВЕРЯЮТ</div>
-          <h2 id="trust-title">Без лишних обещаний.<br><span>Только понятная работа.</span></h2>
+          <h2 id="trust-title">Как бережём обивку</h2>
         </div>
-        <p>До начала чистки объясняем, как будем работать с обивкой, и согласуем стоимость. Мебель остаётся у вас дома.</p>
+
       </div>
 
       <div class="trust-grid">
@@ -507,7 +538,7 @@ main .hero h1 span i{color:#69deff}
             <svg viewBox="0 0 24 24"><path d="M4 12.5 8.3 17 20 5"/><path d="M3.8 5.5h4.7l1.7-2h3.6l1.7 2h4.7v13H3.8z"/></svg>
           </div>
           <div>
-            <b>Сначала смотрите реальные работы</b>
+            <b>Фото и отзывы</b>
             <span>Сравните фото «до и после» и прочитайте отзывы клиентов на Авито.</span>
           </div>
           <a href="#works">Смотреть работы <span aria-hidden="true">↗</span></a>
@@ -517,7 +548,7 @@ main .hero h1 span i{color:#69deff}
           <div class="trust-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24"><path d="M4 6h16M7 3v6M17 3v6M5 10h14v9H5z"/><path d="m8 14 2.2 2.2L16 10.8"/></svg>
           </div>
-          <b>Учитываем ткань и состояние обивки</b>
+          <b>Проверяем ткань</b>
           <span>Перед чисткой проверяем материал и подбираем подходящий способ.</span>
         </article>
 
@@ -525,7 +556,7 @@ main .hero h1 span i{color:#69deff}
           <div class="trust-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24"><path d="M3 11h18M5 11l2-5h10l2 5M5 11v7h14v-7M8 18v2M16 18v2"/><path d="M8 14h.01M16 14h.01"/></svg>
           </div>
-          <b>Цена понятна до начала работы</b>
+          <b>Цена заранее</b>
           <span>Обсуждаем стоимость заранее; дополнительные работы — только после согласования с вами.</span>
         </article>
 
@@ -533,7 +564,7 @@ main .hero h1 span i{color:#69deff}
           <div class="trust-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24"><path d="M12 3 20 6v5c0 5-3.2 8.1-8 10-4.8-1.9-8-5-8-10V6z"/><path d="m8 12 2.5 2.5L16 9"/></svg>
           </div>
-          <b>Без сюрпризов по общению</b>
+          <b>Прямая связь</b>
           <span>Сначала смотрим задачу и согласуем формат работы, затем приступаем.</span>
         </article>
       </div>
@@ -550,8 +581,8 @@ main .hero h1 span i{color:#69deff}
 <section id="contact" class="section contacts-section"><div class="wrap contact-layout">
 <div class="contact-intro">
 <div class="kicker" style="color:#6deaff">НАПИСАТЬ</div>
-<h2>Свяжитесь так, как удобнее.</h2>
-<p>Пришлите фото мебели. Быстро сориентируем по стоимости и согласуем выезд.</p>
+<h2>Куда отправить фото?</h2>
+<p>Снимите мебель целиком и пятна крупным планом.</p>
 <div class="contact-actions"><a class="btn primary" href="tel:+79120883029"><svg class="ui-ico ui-icon-phone" aria-hidden="true" viewBox="0 0 24 24"><path d="M6.6 3.8 9 6.5 7.2 9.4c1.4 2.5 2.9 4 5.4 5.4l2.9-1.8 2.7 2.4c.5.4.6 1.2.2 1.8l-1.3 1.7c-.6.8-1.7 1.1-2.7.7C9 17.7 6.3 15 4.5 11.6c-.4-1-.1-2.1.7-2.7l1.7-1.3c.6-.4 1.4-.3 1.8.2Z"/></svg>Позвонить</a><a class="btn outline" href="https://vk.ru/chisto_doma_nft" target="_blank" rel="noopener">Открыть VK <svg class="ui-ico external-ui" aria-hidden="true" viewBox="0 0 24 24"><path d="M14 5h5v5M13 11l6-6M19 13v5a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></svg></a></div>
 <div class="contact-note"><b>Чисто Дома</b> · Нефтеюганск · выезд на дом</div>
 </div>
@@ -583,7 +614,7 @@ main .hero h1 span i{color:#69deff}
 <details><summary>Можно ли убрать запах животных и пятна от детей?</summary><p>Расскажите о запахе или пятне и приложите фото. Подберём способ с учётом ткани; результат зависит от материала и давности загрязнения.</p></details>
 </div></div></section>
 
-<section class="cta"><div class="wrap"><div class="kicker" style="color:#6de7ff">Чисто Дома · Нефтеюганск</div><h2>Узнайте цену до выезда</h2><p>Пришлите фото обивки и пятен — обсудим задачу, способ чистки и стоимость заранее.</p><div class="actions"><a class="btn primary" href="#contact"><svg class="ui-ico ui-icon-message" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 11.5a7.5 7.5 0 0 1-8 7.4 8.6 8.6 0 0 1-4.1-1L4 19l1.2-3.2A7.2 7.2 0 0 1 4.5 12 7.5 7.5 0 0 1 12 4.5a7.5 7.5 0 0 1 8 7Z"/><path d="M8 12h.01M12 12h.01M16 12h.01"/></svg>Узнать стоимость по фото</a><a class="btn outline" href="tel:+79120883029"><svg class="ui-ico ui-icon-phone" aria-hidden="true" viewBox="0 0 24 24"><path d="M6.6 3.8 9 6.5 7.2 9.4c1.4 2.5 2.9 4 5.4 5.4l2.9-1.8 2.7 2.4c.5.4.6 1.2.2 1.8l-1.3 1.7c-.6.8-1.7 1.1-2.7.7C9 17.7 6.3 15 4.5 11.6c-.4-1-.1-2.1.7-2.7l1.7-1.3c.6-.4 1.4-.3 1.8.2Z"/></svg>Позвонить</a></div></div></section>
+<section class="cta"><div class="wrap"><h2>Остались вопросы?</h2><a class="btn primary" href="#contact">Обсудить чистку</a></div></section>
 </main>
 <script>
 if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
@@ -694,5 +725,43 @@ document.querySelectorAll('.magic-spotlight').forEach(el=>{
   });
 });
 </script><script src="readability-controls.js"></script>
-</body>
+<script>
+{
+const estimate = document.querySelector('.estimate');
+const controls = [...document.querySelectorAll('.qty')];
+const motionAllowed = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+estimate.hidden = false;
+for (const row of controls) {
+  row.hidden = false;
+  const [minus, plus] = row.querySelectorAll('button');
+  const count = row.querySelector('output');
+  row.addEventListener('click', event => {
+    if (!event.target.matches('button')) return;
+    const value = Number(count.value) + (event.target === plus ? 1 : -1);
+    count.value = value;
+    minus.disabled = value === 0;
+    plus.disabled = value >= 99;
+    const total = controls.reduce((sum, item) => {
+      const rate = Number(item.parentElement.querySelector('.price').textContent.replace(/\D/g,''));
+      return sum + rate * item.querySelector('output').value;
+    }, 0);
+    estimate.querySelector('strong').textContent = total ? 'Итого от ' + total.toLocaleString('ru-RU') + ' ₽' : 'Добавьте мебель кнопкой +';
+    if (motionAllowed) count.animate([{transform:'scale(1.35)'},{transform:'scale(1)'}],240);
+  });
+}
+if (motionAllowed && 'IntersectionObserver' in window) {
+  const appear = new IntersectionObserver(entries => {
+    for (const entry of entries) if (entry.isIntersecting) {
+      entry.target.classList.add('arrive');
+      appear.unobserve(entry.target);
+    }
+  });
+  const watch = () => document.querySelectorAll('main section, main h2, main h3, main p, main article, main .contact, main details, main .review, main .actions, main .eyebrow, main .kicker, main .estimate').forEach(el => {
+    if (!el.classList.contains('arrive')) appear.observe(el);
+  });
+  watch();
+  new MutationObserver(watch).observe(document.querySelector('#reviewGrid'), {childList:true});
+}
+}
+</script></body>
 </html>
